@@ -12,6 +12,11 @@
     "url": "https://github.com/bitwarden/billing-relay/issues"
   },
   "homepage": "https://bitwarden.com",
+  "packageManager": "pnpm@11.5.2",
+  "engines": {
+    "node": ">=22.22.1",
+    "pnpm": ">=11.5.2"
+  },
   "devDependencies": {
     "husky": "9.1.7",
     "lint-staged": "17.6.0",
@@ -21,6 +26,6 @@
     "*": "prettier --cache --write --ignore-unknown"
   },
   "scripts": {
-    "prepare": "husky install"
+    "prepare": "husky"
   }
 }
