@@ -12,10 +12,10 @@
     "url": "https://github.com/bitwarden/billing-relay/issues"
   },
   "homepage": "https://bitwarden.com",
-  "packageManager": "pnpm@11.5.2",
+  "packageManager": "pnpm@12.21.0",
   "engines": {
     "node": ">=22.22.1",
-    "pnpm": ">=11.5.2"
+    "pnpm": ">=12.21.0"
   },
   "devDependencies": {
     "husky": "9.1.7",
